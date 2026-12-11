@@ -85,3 +85,24 @@ GitHub Actions ejecuta las pruebas al hacer push a `main` y en pull requests dir
 - **Stage 4:** propuestas basadas en reglas solo tras aprobación y congelamiento explícito de reglas operativas.
 
 No hay funciones de trading, apalancamiento, CFDs, margen ni envío de órdenes en esta versión.
+
+## Bitácora de investigación — 2026-12-11
+
+**Instrucción:** retomar Stage 1 únicamente como investigación documental. Toda alternativa debe ser gratuita permanentemente; descartar pruebas, créditos promocionales y funciones esenciales pagadas. No realizar consultas API, crear cuentas, descargar datos ni iniciar backtesting sin autorización y validación previa.
+
+**Hallazgos:**
+
+- **Twelve Data Basic:** precio publicado de $0, con 8 créditos API/minuto y 800/día. Sin embargo, la página de precios lo presenta para pruebas/proyectos personales y especifica uso interno no-display; el soporte indica que Basic es para evaluar la API y no está licenciado para uso comercial. No queda acreditado que permita alimentar de forma permanente la interfaz de esta aplicación. **No aprobado como proveedor de Stage 1.**
+- **Market History:** ofrece gratuitamente los últimos 100 datos diarios para determinados pares spot de Binance, incluido BTCUSDT. El acceso al rango histórico completo requiere comprar barras (precio publicado desde $5 por millón). Por tanto, no cumple el requisito de historial completo 100% gratuito. Puede quedar como referencia limitada, no como fuente histórica aprobada.
+- **BTCUSDT no equivale a BTC/USD:** es un par cotizado contra USDT y no debe sustituirse silenciosamente por BTC/USD.
+
+**Fuentes consultadas:**
+- Twelve Data pricing: https://twelvedata.com/pricing
+- Twelve Data trial: https://support.twelvedata.com/en/articles/5335783-trial
+- Twelve Data personal/commercial usage: https://support.twelvedata.com/en/articles/5332349-commercial-and-personal-usage
+- Twelve Data terms: https://twelvedata.com/terms
+- Market History crypto spot: https://getmarkethistory.com/data/crypto/spot
+
+**Archivos modificados:** `README.md` únicamente.
+
+**Estado:** [PENDIENTE: identificar fuentes de precios e históricos que sean gratuitas permanentemente y permitan el uso personal/local previsto, verificando cobertura de los 13 instrumentos y condiciones de licencia. No iniciar integración ni backtesting.]
